@@ -1,0 +1,15 @@
+# Voice Input for Claude Code - Dependencies
+
+# Whisper for speech recognition
+openai-whisper==20231117
+
+# Audio processing
+pyaudio==0.2.14
+
+# Keyboard emulation (Windows/Linux/Mac)
+keyboard==0.13.5
+
+# Additional dependencies for Whisper
+torch>=2.0.0
+torchaudio>=2.0.0
+numpy>=1.20.0
